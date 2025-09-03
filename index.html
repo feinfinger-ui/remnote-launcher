@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="refresh" content="0;url=shortcuts://run-shortcut?name=RemNoteStart">
+  <title>RemNote Launcher</title>
+  <script>
+    // Fallback: nochmal versuchen, falls Meta-Refresh geblockt wird
+    window.addEventListener('load', function() {
+      setTimeout(function() {
+        window.location.href = "shortcuts://run-shortcut?name=RemNoteStart";
+      }, 150);
+    });
+  </script>
+  <style>
+    body { font-family: -apple-system, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial; padding:2rem; color:#222; }
+    .box { max-width:620px; margin:30px auto; background:#f7f7f9; padding:20px; border-radius:10px; }
+    a.button { display:inline-block; margin-top:12px; padding:10px 14px; border-radius:8px; text-decoration:none; border:1px solid #ddd; background:white; color:#111; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h2>RemNote starten</h2>
+    <p>Wenn sich RemNote nicht automatisch öffnet, klicke bitte auf den Button:</p>
+    <p><a class="button" href="shortcuts://run-shortcut?name=RemNoteStart">RemNote starten</a></p>
+    <p style="font-size:0.9rem;color:#555">Hinweis: Der Browser fragt dich beim ersten Mal, ob er die Kurzbefehle-App öffnen darf — bestätige das.</p>
+  </div>
+</body>
+</html>
